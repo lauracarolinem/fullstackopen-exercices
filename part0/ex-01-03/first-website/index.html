@@ -1,0 +1,48 @@
+<!doctype html>
+
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>My test page</title>
+    <link href="styles/styles.css" rel="stylesheet"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <h1>The dumb cute kitten world</h1>
+    <img src="images/kitten.jpg" alt="cute dumb kitten" />
+    <p>This is the cutest and dumbess kitten alive, and here is why: </p>
+    <!-- usar <ol> quando eu preciso de uma lista ordenada -->
+    <ul>
+        <li>he/she/they are a kitten (a cat offsring) </li>
+        <li>he/she/they are very cute, i could smash them </li>
+        <li>he/she/they has a very stupid face, therefore cute and idiot </li>
+    </ul>
+    <p>If you want to see a full kitten video, <a href="https://www.youtube.com/watch?v=_uN2aPIdVYI"> watch this one </a></p>
+    
+
+    <p>If you want to adopt a kitten, leave your data bellow and we will get in touch</p>
+
+    <form action="/my-handling-form-page" method="post">
+      <p>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="user-name" />
+      </p>
+      <p>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="user-email"/>
+      </p>
+      <p>
+        <label for="msg">Reason why you want to adopt:</label>
+        <textarea id="msg" name="name-message"></textarea>
+      </p>
+      <p class="button">
+        <button type="submit">Send</button>
+      </p>
+    </form>
+  </body>
+</html>
